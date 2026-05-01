@@ -1,0 +1,191 @@
+ 
+/*VARIABLES GLOBALES Y ESTILOS BASE*/
+:root {
+    --costarena-primary: #f39c12; 
+    --costarena-dark: #2c3e50;
+}
+
+body {
+    background-color: #f4f4f4;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.navbar {
+    border-bottom: 3px solid var(--costarena-primary);
+}
+
+footer a:hover {
+    color: var(--costarena-primary) !important;
+}
+
+/*Títulos de páginas interiores*/
+.page-title {
+    color: var(--costarena-dark);
+    font-weight: 700;
+    margin-bottom: 30px;
+    border-bottom: 3px solid var(--costarena-primary);
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+/*PÁGINA PRINCIPAL*/
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+    filter: brightness(0.6);
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.section-title {
+    color: var(--costarena-dark);
+    border-left: 5px solid var(--costarena-primary);
+    padding-left: 15px;
+    margin-bottom: 30px;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #fff3e0;
+    color: var(--costarena-primary);
+    font-weight: bold;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+    border-color: rgba(0,0,0,.125);
+}
+
+/*TARJETAS Y EFECTOS HOVER*/
+.card, .info-card, .product-card, .contact-card, .terms-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    border-radius: 12px;
+}
+
+.card:hover, .info-card:hover, .product-card:hover, .contact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+/*QUIÉNES SOMOS*/
+.team-img {
+    height: 250px;
+    object-fit: cover;
+    border-bottom: 3px solid var(--costarena-primary);
+}
+
+/*COMERCIALIZACIÓN*/
+.card-header-custom {
+    background-color: var(--costarena-dark);
+    color: white;
+    padding: 20px;
+    border-bottom: 4px solid var(--costarena-primary);
+}
+
+.custom-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.custom-list li {
+    position: relative;
+    padding-left: 40px;
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+    color: #4a4a4a;
+}
+
+.custom-list li svg {
+    position: absolute;
+    left: 0;
+    top: 4px;
+    color: var(--costarena-primary);
+}
+
+/*CATÁLOGO */
+.product-img {
+    height: 220px;
+    object-fit: cover;
+    width: 100%;
+    border-bottom: 1px solid #eee;
+}
+
+.price-tag {
+    color: #28a745;
+    font-weight: 800;
+    font-size: 1.5rem;
+}
+
+/*CONTACTOS Y FORMULARIO*/
+.contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.contact-list li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+    color: #4a4a4a;
+}
+
+.contact-icon {
+    color: var(--costarena-primary);
+    margin-right: 15px;
+    margin-top: 3px;
+}
+
+.form-control:focus {
+    border-color: var(--costarena-primary);
+    box-shadow: 0 0 0 0.25rem rgba(243, 156, 18, 0.25);
+}
+
+.btn-costarena {
+    background-color: var(--costarena-dark);
+    color: white;
+    font-weight: 600;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-costarena:hover {
+    background-color: var(--costarena-primary);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.success-card { border-top: 5px solid #28a745; }
+.success-icon { color: #28a745; width: 80px; height: 80px; margin-bottom: 20px; }
+
+/* PÁGINA TÉRMINOS Y USOS*/
+.section-heading {
+    color: var(--costarena-dark);
+    font-weight: bold;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.section-icon {
+    color: var(--costarena-primary);
+    margin-right: 10px;
+}
+
+.terms-text {
+    color: #555;
+    line-height: 1.7;
+    font-size: 1.05rem;
+    margin-bottom: 25px;
+}
